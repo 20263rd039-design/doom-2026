@@ -74,18 +74,7 @@ No hace falta decirlo igual: compara el significado, no las palabras. También p
 
 ## Cómo funciona
 
-```mermaid
-flowchart LR
-    M([Tu voz]) --> R[Reconocimiento de voz<br>de Apple, en el Mac]
-    R --> I{¿Qué pide?}
-    I -->|una orden| J[Lógica de Vega]
-    I -->|cualquier frase| L[Modelo de lenguaje<br>local, con Ollama]
-    J -->|lo que acaba de hacer| L
-    L --> V([Voz de Vega])
-    J --> D[Juego de 1997]
-    D --> G[Motor gráfico<br>en Metal]
-    G --> P([Pantalla])
-```
+![Esquema: de tu voz a la respuesta de Vega y a la pantalla](docs/img/como-funciona.svg)
 
 El juego de 1997 sigue decidiendo dónde está todo y qué pasa. Encima hay dos piezas nuevas que lo leen: el motor gráfico, que lo dibuja de otra forma, y Vega, que se mueve y dispara con las mismas reglas que tú.
 

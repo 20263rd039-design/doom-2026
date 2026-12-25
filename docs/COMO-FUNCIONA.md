@@ -17,17 +17,7 @@
 
 DOOM guarda sus mapas en dos dimensiones, con alturas. `hd_scene.c` los convierte en paredes, suelos y techos en 3D al entrar en cada nivel, y los actualiza cuando algo se mueve.
 
-```mermaid
-flowchart TD
-    A[Mapa y objetos del juego] --> B[Geometría, modelos y luces]
-    B --> C[Primera pasada:<br>color, relieve, brillo y distancia]
-    B --> S[Sombras del sol y de cada luz]
-    C --> D[Iluminación]
-    S --> D
-    D --> E[Reflejos y niebla]
-    E --> F[Suavizado entre cuadros]
-    F --> G[Resplandor, color y marcador]
-```
+![Esquema: los pasos del dibujo](img/imagen.svg)
 
 - **Materiales.** Cada textura original se reconoce como metal, piedra, madera o tierra, y se combina con una fotografía de ese material. Así conserva su dibujo y gana detalle.
 - **Resolución.** Si un cuadro tarda demasiado, baja un poco la resolución interna; si sobra tiempo, la sube.
@@ -59,19 +49,7 @@ La orden se cumple al momento, sin esperar al modelo de lenguaje.
 
 El modelo recibe una nota con lo que pasa de verdad (salud, munición, enemigos a la vista y lo que Vega acaba de hacer) y tu frase. La conversación solo crece por el final: así el modelo lee únicamente lo nuevo y empieza a hablar en uno o dos segundos.
 
-```mermaid
-sequenceDiagram
-    actor Tú
-    participant Oído
-    participant Vega
-    participant Modelo
-    Tú->>Oído: «Dame un arma mejor»
-    Oído->>Vega: orden ARMA
-    Vega->>Vega: te lanza una escopeta
-    Vega->>Modelo: situación + lo que hizo + tu frase
-    Modelo-->>Vega: respuesta, frase a frase
-    Vega-->>Tú: la dice en voz alta
-```
+![Esquema: una conversación con Vega](img/conversacion.svg)
 
 El modelo tarda en cargar. Hasta que está listo, Vega obedece y contesta con frases preparadas; si le hiciste una pregunta, la responde al despertar.
 

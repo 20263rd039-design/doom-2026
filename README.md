@@ -39,7 +39,7 @@ Es el mismo mapa y la misma lógica de juego. Cambia todo lo que se ve. Los grá
 Necesitas macOS 14 o posterior y las herramientas de Apple (`xcode-select --install`).
 
 ```bash
-git clone <dirección de este repositorio> doom-2026
+git clone https://github.com/20263rd039-design/doom-2026.git
 cd doom-2026
 ./instalar.sh
 ```

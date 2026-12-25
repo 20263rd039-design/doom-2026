@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Tiempo hasta que Vega conversa"><rect width="900" height="284" rx="14" fill="#12161c"/><text x="32" y="44" fill="#f2f5f8" font-size="22" font-weight="600">Tiempo hasta que Vega conversa</text><text x="32" y="70" fill="#9aa6b2" font-size="14">Mínimo y máximo de los arranques medidos. Mientras tanto ya obedece y contesta con frases cortas.</text>
+<text x="250" y="120" fill="#d5dce3" font-size="16" text-anchor="end">Antes</text><rect x="266" y="96" width="374" height="36" rx="6" fill="#6b7683" opacity="0.45"/>
+<rect x="266" y="96" width="336" height="36" rx="6" fill="#6b7683"/>
+<text x="652" y="120" fill="#f2f5f8" font-size="16" font-weight="600">35–39 s</text>
+<text x="250" y="178" fill="#d5dce3" font-size="16" text-anchor="end">Ahora, normal</text><rect x="266" y="154" width="134" height="36" rx="6" fill="#3fb68b" opacity="0.45"/>
+<rect x="266" y="154" width="58" height="36" rx="6" fill="#3fb68b"/>
+<text x="412" y="178" fill="#f2f5f8" font-size="16" font-weight="600">6–14 s</text>
+<text x="250" y="236" fill="#d5dce3" font-size="16" text-anchor="end">Ahora, Mac ocupado</text><rect x="266" y="212" width="480" height="36" rx="6" fill="#d9a441" opacity="0.45"/>
+<rect x="266" y="212" width="288" height="36" rx="6" fill="#d9a441"/>
+<text x="758" y="236" fill="#f2f5f8" font-size="16" font-weight="600">30–50 s</text></svg>

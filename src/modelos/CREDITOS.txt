@@ -1,0 +1,47 @@
+Modelos 3D del proyecto Unvanquished (https://unvanquished.net)
+Origen: https://github.com/UnvanquishedAssets/res-players_src.dpkdir
+Revisión: bbf9e8f276b3cf3f4b3fab217f2c947d2dd25515
+Autores y licencias según https://wiki.unvanquished.net/wiki/Credits/Media
+
+pesado   (Battlesuit)      PhilZero, lhdc, Stannum, gavlig, Ishq           CC BY-SA 3.0
+soldado  (Male y armadura) Angelo, Stannum, Viech                          CC BY-SA 3.0
+tyrant   (Tyrant)          Gregstein, DandoomBuggy, gavlig                 CC BY-SA 4.0
+dragoon  (Dragoon)         Khaos, RXMT, Enneract, Viech, gavlig            CC BY-SA 3.0
+marauder (Marauder)        Sewer Hrehorowicz, Osiris, Russ Briggeman Jr.,
+                           Burning Ice                                     CC BY-SA 2.5
+mantis   (Mantis)          Sewer Hrehorowicz, Cupside, Stannum             CC BY-SA 3.0
+arana    (Dretch)          Gregstein, DandoomBuggy, gavlig                 CC BY-SA 3.0
+
+Armas (https://github.com/UnvanquishedAssets/res-weapons_src.dpkdir, 5af7744d4d295ef71ea30b5b4e29d166555b152a)
+a_pistola       (Blaster)        Stannum                                   CC BY-SA 3.0
+a_plasma        (Pulse Rifle)    Stannum, Ishq                             CC BY-SA 3.0
+a_bfg           (Lucifer Cannon) Stannum                                   CC BY-SA 3.0
+a_escopeta      (Shotgun)        equipo de Unvanquished; la página de créditos no
+                                 nombra al autor          licencia general del proyecto,
+                                                          CC BY-SA 2.5 (COPYING.txt)
+a_motosierra    (Painsaw)        equipo de Unvanquished; la página de créditos
+                                 (OverFlow, Jex) describe una versión anterior
+                                                                           CC BY-SA 2.5
+a_ametralladora (Chaingun)       basada en "Minigun XM214-A" de extreazz, CC BY 4.0:
+  https://sketchfab.com/3d-models/minigun-xm214-a-93c57731ed8648e99c359c865f748888
+manos y escopeta de los soldados: equipo de Unvanquished                   CC BY-SA 2.5
+
+a_cohetes y texturas RL*: Rocket Launcher de Xonotic, Team Xonotic, GPL 3 o posterior
+  https://gitlab.com/xonotic/xonotic-data.pk3dir (71039905714b83467fc01e12fc5e7c4d5b97d1db)
+  https://www.gnu.org/licenses/gpl-3.0.html
+
+Objetos, barriles y cohetes (o_*.mdl, objeto*): hechos para este juego con
+herramientas/objetos.swift, sin material de terceros.
+
+Materiales de paredes y suelos (mat_*): ambientCG, CC0 1.0, https://ambientcg.com
+  MetalPlates001, MetalPlates006, MetalPlates013, DiamondPlate008C, Marble012, Concrete034,
+  Concrete042A, Bricks059, Bricks076C, Rock030, Ground054, Planks012
+
+Cambios: mallas y animaciones convertidas a otro formato (.mdl) con una versión
+reducida para lejos, animaciones a 30 cuadros por segundo como máximo, texturas
+reducidas y una escopeta puesta en manos de los soldados. El juego los tiñe de
+distintos colores. Estos archivos modificados se distribuyen con las mismas licencias:
+https://creativecommons.org/licenses/by-sa/2.5/
+https://creativecommons.org/licenses/by-sa/3.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+https://creativecommons.org/licenses/by/4.0/

@@ -1,0 +1,16 @@
+build/
+build-test/
+*.dSYM/
+*.o
+src/doom
+src/doom-test
+src/doom-bench
+src/doom-hdbench
+*.tex
+*.wad
+wads/
+DOOM.app/
+doom.log
+doomrc
+*.dsg
+.DS_Store

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 284" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif" role="img" aria-label="Trabajo de la gráfica por cuadro"><rect width="900" height="284" rx="14" fill="#12161c"/><text x="32" y="44" fill="#f2f5f8" font-size="22" font-weight="600">Trabajo de la gráfica por cuadro</text><text x="32" y="70" fill="#9aa6b2" font-size="14">2560×1600 con escala 0.6, Mac M2. A 60 fps hay 16.7 ms disponibles.</text>
+<text x="250" y="120" fill="#d5dce3" font-size="16" text-anchor="end">Mediana</text><rect x="266" y="96" width="310" height="36" rx="6" fill="#3fb68b"/>
+<text x="588" y="120" fill="#f2f5f8" font-size="16" font-weight="600">10.8 ms</text>
+<text x="250" y="178" fill="#d5dce3" font-size="16" text-anchor="end">Percentil 95</text><rect x="266" y="154" width="374" height="36" rx="6" fill="#3fb68b"/>
+<text x="652" y="178" fill="#f2f5f8" font-size="16" font-weight="600">13 ms</text>
+<text x="250" y="236" fill="#d5dce3" font-size="16" text-anchor="end">Límite a 60 fps</text><rect x="266" y="212" width="480" height="36" rx="6" fill="#6b7683"/>
+<text x="758" y="236" fill="#f2f5f8" font-size="16" font-weight="600">16.7 ms</text></svg>
